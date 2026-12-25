@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shobhita Sohal | Business Intelligence Analyst</title>
+  <meta name="description" content="Portfolio of Shobhita Sohal, Business Intelligence Analyst in Mississauga, ON: Power BI, DAX, SQL, Microsoft Fabric, BigQuery." />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Page-wide background: faint grid + floating glows -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn grad hire" href="#contact">Hire me <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <span class="hero-pill reveal" id="hero-status"></span>
+        <h1 class="reveal" id="hero-name"></h1>
+        <p class="hero-role grad-text reveal" id="hero-role"></p>
+        <p class="tagline reveal" id="hero-tagline"></p>
+        <div class="cta reveal">
+          <a class="btn light" href="#projects">View my work <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" id="hero-resume" target="_blank" rel="noopener">Download resume</a>
+          <div class="socials" id="hero-socials"></div>
+        </div>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+      <div class="hero-photo-wrap reveal" id="hero-photo-wrap">
+        <div class="hero-photo" id="hero-photo"></div>
+        <span class="photo-badge" id="photo-badge"></span>
+      </div>
+      <a href="#skills-strip" class="scroll-cue" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- Core skills strip -->
+    <section class="skills-strip" id="skills-strip" aria-label="Core skills">
+      <p class="strip-label wrap">Core skills</p>
+      <div class="marquee"><div class="marquee-track left" id="marquee-1"></div></div>
+      <p class="strip-link"><a href="#skills">See all skills &amp; technologies <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <!-- What I do -->
+    <section id="services" class="wrap section">
+      <p class="eyebrow reveal">What I do</p>
+      <h2 class="reveal">How I help teams decide faster</h2>
+      <div class="services" id="services-list"></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="wrap section">
+      <p class="eyebrow reveal">Selected work</p>
+      <h2 class="big reveal">My projects <span class="count" id="project-count"></span></h2>
+      <div class="filters reveal" id="filters"></div>
+      <div class="grid" id="project-grid"></div>
+      <div class="show-all-wrap"><button class="btn ghost" id="show-all" hidden></button></div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="wrap section">
+      <p class="eyebrow reveal">Toolkit</p>
+      <h2 class="big reveal">Skills &amp; technologies</h2>
+      <p class="section-sub reveal">The stack I use to extract, model, analyse and report on data.</p>
+      <div class="skills" id="skills-list"></div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="wrap section">
+      <p class="eyebrow reveal">Credentials</p>
+      <h2 class="big reveal">Certifications <span class="count" id="cert-count"></span></h2>
+      <div class="certs" id="certs"></div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="wrap section">
+      <p class="eyebrow reveal center">Career</p>
+      <h2 class="big reveal center">Experience</h2>
+      <div class="timeline" id="timeline">
+        <div class="tl-track" aria-hidden="true"><div class="tl-fill" id="tl-fill"></div></div>
+        <div id="exp-list"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="wrap section">
+      <p class="eyebrow reveal">Learning</p>
+      <h2 class="big reveal">Education</h2>
+      <div class="edu-grid" id="edu-list"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="wrap section">
+      <div class="contact-box reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect</h2>
+        <p>Open to Business Intelligence and Data Analyst roles in the Greater Toronto Area.</p>
+        <div class="cta" id="contact-cta"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer" id="footer"></footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
