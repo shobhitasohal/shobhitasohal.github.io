@@ -41,8 +41,8 @@ const PROFILE = {
   // Your photo. This loads your GitHub profile picture, so it updates when you change it on GitHub.
   // To use a different photo instead, upload it to "images" and write e.g. "images/shobhita.jpg".
   photo: "https://github.com/shobhitasohal.png?size=900",
-  status: "Open to BI & Data Analyst roles",  // small coloured line above your name ("" to hide)
-  photoBadge: "Open to opportunities",        // badge on your photo ("" to hide)
+  status: "",  // small coloured line above your name ("" to hide)
+  photoBadge: "",        // badge on your photo ("" to hide)
   stats: [ // value, label, and an optional smaller note line
     { value: "3+", label: "Years in BI", note: "Data extraction, analysis & reporting" },
     { value: "30%", label: "Faster reporting turnaround", note: "Through automation" },
