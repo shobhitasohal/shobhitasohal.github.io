@@ -371,7 +371,7 @@ where row_num > 1;`,
     cover: "images/covers/retail-mart.jpg", // photo on the home-page card
     category: "SQL + Power BI",
     summary:
-      "A 4-phase SQL Server analytics pipeline (EDA → KPIs → advanced analytics → views) feeding a 3-page Power BI dashboard across $29.3M revenue, 17,975 customers and 219 products.",
+      "A 4-phase SQL Server analytics pipeline (EDA → KPIs → advanced analytics → views) feeding a 3-page Power BI dashboard across $29.3M revenue, 17,975 customers and 130 products.",
     tools: ["SQL Server", "Window Functions", "Power BI", "DAX"],
     github: "https://github.com/shobhitasohal/Retail-Sales-Analytics-SQL-PowerBI",
     demo: "",
@@ -380,7 +380,7 @@ where row_num > 1;`,
       type: "End-to-end analytics project",
       role: "Solo: SQL pipeline, data model, dashboard",
       timeline: "",
-      data: "3 years of sales (2011–2013) · 17,975 customers · 219 products",
+      data: "3 years of sales (2011–2013) · 17,975 customers · 130 products",
       deliverable: "4 SQL scripts, 5 SQL views and a 3-page Power BI dashboard",
     },
 
@@ -401,7 +401,7 @@ where row_num > 1;`,
       { title: "Phase 1: Exploratory data analysis", text: "Validated dataset dimensions and date range, identified 17,975 unique customers, and checked data quality across fact and dimension tables." },
       { title: "Phase 2: KPI calculations", text: "Revenue, orders and volume by year; monthly revenue with a 3-month moving average; YoY growth with LAG(); category revenue share per year." },
       { title: "Phase 3: Advanced analytics", text: "Product performance vs category average with AVG() OVER (PARTITION BY); customers segmented into 4 age bands and 4 status groups; products classified into 4 cost tiers." },
-      { title: "Phase 4: SQL views", text: "Built 5 views as the single source of truth for Power BI, with no CSV exports or intermediate files." },
+      { title: "Phase 4: SQL views", text: "Built 5 SQL views to hold the reporting logic, then exported the results as CSV files for Power BI." },
       { title: "3-page Power BI dashboard", text: "Executive overview, customer analysis and product performance pages, cross-filtered by year and product category slicers." },
     ],
 
@@ -450,25 +450,26 @@ from product_sales_with_avg;`,
     insights: [
       { headline: "179.5% revenue growth", text: "Revenue grew from $5.8M in 2012 to $16.3M in 2013, the strongest period in the data." },
       { headline: "Bikes drive 93.9% of revenue", text: "Bikes brought in $15.4M of 2013's $16.3M, with Road Bikes ($14.5M) leading every sub-category." },
-      { headline: "54.4% are one-time buyers", text: "9,778 customers never came back: the single largest retention opportunity. 1,969 churned customers are win-back candidates." },
-      { headline: "143 products below average", text: "76 products beat their category average and 143 fall short, giving a clear basis for portfolio decisions." },
+      { headline: "Growth came from smaller orders", text: "Average order value fell from $3,193 in 2011 to $768 in 2013 while orders grew from 2,216 to 21,287." },
+      { headline: "63% bought only once", text: "11,333 of 17,975 customers placed a single order: the largest retention opportunity." },
+      { headline: "57 of 102 products below average", text: "In 2013, 45 products beat their category's average revenue and 57 fell short, giving a clear basis for portfolio decisions." },
     ],
 
     recommendations: [
-      "Target the 9,778 one-time buyers with re-engagement campaigns to drive a second purchase.",
+      "Target the 9,778 more recent one-time buyers with re-engagement campaigns to drive a second purchase.",
       "Focus loyalty and upsell programs on the 6,228 active customers and marketing on the 30–44 age group ($15.7M of revenue).",
-      "Review the 143 below-average products for promotion, bundling or rationalisation.",
+      "Review the 57 below-average products from 2013 for promotion, bundling or rationalisation.",
     ],
 
     results: [
-      "Tracked $29.3M revenue across 58.4K orders and 179.5% YoY growth",
-      "Flagged 54.4% one-time buyers as the top retention opportunity",
-      "Tagged 143 below-average products for portfolio decisions",
+      "Tracked $29.3M revenue across 26.8K orders and 179.5% YoY growth",
+      "Flagged 63% one-time buyers as the top retention opportunity",
+      "Tagged 57 of 102 products below average in 2013 for portfolio decisions",
     ],
 
     challenges: [
       { challenge: "The raw data included partial years (2010 and 2014) that would distort yearly comparisons.", solution: "Validated the date range in Phase 1 and limited the analysis to the complete years 2011–2013." },
-      { challenge: "Keeping Power BI consistent with the SQL logic.", solution: "Published 5 SQL views as the single source of truth, so Power BI models and visualises without re-implementing logic." },
+      { challenge: "Keeping Power BI consistent with the SQL logic.", solution: "Kept the business logic in 5 SQL views and loaded their exported results into Power BI, so the same definitions are used throughout." },
     ],
 
     next: [
